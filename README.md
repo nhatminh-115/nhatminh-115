@@ -41,7 +41,7 @@ A multi-camera computer-vision pipeline for detecting, tracking, and classifying
 - Reached **7.46 ms CPU latency** with **F1 = 0.92** on the EfficientNet route; SigLIP ONNX FP16 achieved **3.2× GPU speedup** over its PyTorch FP32 baseline.
 - Built a human-in-the-loop MLOps workflow with versioned labels, disagreement monitoring, gated EC2 Spot retraining, and MLflow/DagsHub artifact tracking.
 
-### [UEH Campus Digital Twin](https://github.com/nhatminh-115/IoT-DigitalTwin-Backend) — Environmental Monitoring & ML Backend
+### UEH Campus Digital Twin — Environmental Monitoring & ML Backend
 
 An operational campus environmental-monitoring system combining sensor data, ML services, and user-facing applications.
 
@@ -50,7 +50,7 @@ An operational campus environmental-monitoring system combining sensor data, ML 
 - Integrated an autoencoder anomaly detector with feature-level attribution.
 - Connected the ML services to FastAPI, a Unity 3D client, Streamlit monitoring, and a Telegram assistant powered by Groq Llama 3.3 70B.
 
-### [Patch-Content Fungibility (PCF)](https://github.com/nhatminh-115/Patch-Content-Fungibility) — Vision Transformer Research
+### Patch-Content Fungibility (PCF) — Vision Transformer Research
 
 A mechanistic study of how replaceable late-layer patch representations are under fixed token positions, sequence length, and model weights.
 
