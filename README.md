@@ -16,6 +16,16 @@ I am particularly interested in applied AI engineering: turning research and mod
 
 ## Selected Projects
 
+### [Kuractus](https://github.com/nhatminh-115/Kuractus) — Personal AI Workspace & Governed Agent Runtime
+
+An actively developed desktop-first personal AI workspace centered on persistent project context and governed, inspectable agent execution.
+
+- Built a Tauri 2 desktop application with a React/TypeScript workspace and FastAPI sidecar, backed by local SQLite and a separate SQLite store for LangGraph checkpoints.
+- Designed a LangGraph root orchestrator with provider-neutral model routing, bounded Coding and Research specialists, and a context compiler for conversation history, memory, and explicitly selected workspace objects.
+- Implemented capability-scoped tools, MCP integration, privacy boundaries, and durable approval checkpoints for consequential operations.
+- Engineered run recovery, idempotent chat turns, cooperative cancellation, execution traces, and an inspectable Board execution graph.
+- Integrated scheduled and webhook-triggered automations, academic research, configurable public web search, and workspace artifacts.
+
 ### [ReframeBot](https://github.com/nhatminh-115/ReframeBot) — LLM Fine-tuning, Inference & Safety
 
 A local LLM application built around fine-tuning, efficient inference, retrieval, and safety evaluation.
@@ -58,6 +68,7 @@ A mechanistic study of how replaceable late-layer patch representations are unde
 - **LLM Engineering:** PEFT/LoRA, TRL (SFT/DPO), AWQ, vLLM, ChromaDB, LangGraph, RAGAS, LangSmith
 - **Computer Vision:** YOLO, EfficientNetV2, SigLIP, ByteTrack, WBF, OpenCV
 - **Backend & APIs:** FastAPI, REST APIs, OpenAI-compatible APIs, SSE, asynchronous processing, background processing
+- **Agent & Systems Engineering:** MCP, Tauri 2, React, TypeScript, SQLite, context engineering, durable execution, tool governance, execution observability
 - **Data & Databases:** PostgreSQL, Supabase, data ingestion, data validation, data-quality pipelines
 - **MLOps & Cloud:** AWS EC2/S3, Docker, Terraform, GitHub Actions, CI/CD, MLflow, DagsHub, model monitoring, drift detection, automated retraining
 
