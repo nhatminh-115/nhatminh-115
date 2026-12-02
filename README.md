@@ -10,15 +10,11 @@ Ho Chi Minh City, Vietnam · Robotics & Artificial Intelligence, University of E
 
 ## About
 
-I build and deploy AI/ML systems across LLM applications, computer vision, and data-driven monitoring. My work focuses on model development, evaluation, inference optimization, backend integration, and making systems reliable beyond a successful demo.
-
-I am particularly interested in applied AI engineering: turning research and model capabilities into measurable, maintainable software.
+Curious about how intelligent systems work, how they fail, and how to make them better. I enjoy exploring ideas through research and experimentation, then taking them further through engineering particularly in LLMs, agent systems, computer vision, and applied AI.
 
 ## Selected Projects
 
-### Kuractus — Personal AI Workspace & Agent Runtime | [GitHub](https://github.com/nhatminh-115/Kuractus)
-
-*Personal AI Workspace | Stateful Agent Runtime*
+### [Kuractus](https://github.com/nhatminh-115/Kuractus) — Personal AI Workspace & Agent Runtime 
 
 Designed and developed a desktop AI workspace that transforms natural-language requests into structured, multi-step workflows, combining LLM reasoning, governed tool execution, and persistent workspace operations.
 
@@ -64,14 +60,13 @@ A mechanistic study of how replaceable late-layer patch representations are unde
 
 ## Technical Skills
 
-- **Programming:** Python, C++, SQL
-- **ML Frameworks & Runtime:** PyTorch, TensorFlow, Transformers, ONNX Runtime
-- **LLM Engineering:** PEFT/LoRA, TRL (SFT/DPO), AWQ, vLLM, ChromaDB, LangGraph, RAGAS, LangSmith
-- **Computer Vision:** YOLO, EfficientNetV2, SigLIP, ByteTrack, WBF, OpenCV
-- **Backend & APIs:** FastAPI, REST APIs, OpenAI-compatible APIs, SSE, asynchronous processing, background processing
-- **Agent Systems:** LangGraph orchestration, MCP, context engineering, durable execution, tool governance, execution observability
-- **Data & Databases:** PostgreSQL, Supabase, data ingestion, data validation, data-quality pipelines
-- **MLOps & Cloud:** AWS EC2/S3, Docker, Terraform, GitHub Actions, CI/CD, MLflow, DagsHub, model monitoring, drift detection, automated retraining
+- **Programming Languages**: Python, C++, SQL
+- **ML Frameworks & Runtime**: PyTorch, TensorFlow, Transformers, ONNX Runtime
+- **LLM Engineering**: PEFT/LoRA, TRL (SFT/DPO), AWQ, vLLM, ChromaDB, LangGraph, RAGAS, LangSmith, DeepSeek API, Tavily API
+- **Computer Vision**: YOLO, EfficientNetV2, SigLIP, ByteTrack, WBF, OpenCV
+- **Backend & API Engineering**: FastAPI, REST APIs, OpenAI-compatible APIs, SSE, Asynchronous Processing, Background Processing
+- **Databases & Data Engineering**: PostgreSQL, SQLite, Supabase, Data Ingestion, Data Validation, Data Quality Pipelines
+- **MLOps & Cloud Infrastructure**: AWS EC2/S3, Docker, Terraform, GitHub Actions, CI/CD, MLflow, DagsHub, Model Monitoring, Drift Detection, Automated Retraining
 
 ## Education
 
@@ -86,4 +81,4 @@ Expected graduation: **March 2027** · GPA: **3.65/4.00** · TOEIC Listening & R
 
 ---
 
-*Interested in AI/ML engineering roles across applied AI, LLM systems, and computer vision.*
+*Interested in AI/ML engineering roles across applied AI, LLM and agent systems, computer vision — and research, too :)*
