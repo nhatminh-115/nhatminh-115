@@ -4,7 +4,7 @@
 
 Ho Chi Minh City, Vietnam · Robotics & Artificial Intelligence, University of Economics Ho Chi Minh City (UEH)
 
-[LinkedIn](https://www.linkedin.com/in/nnminh115/) · [Email](mailto:nhatminhvcst115@gmail.com) · [GitHub](https://github.com/nhatminh-115)
+[LinkedIn](https://www.linkedin.com/in/nnminh115/) · [Email](mailto:nhatminhvcst115@gmail.com) ·  [Portfolio](https://minh-portfolio-ai.vercel.app)
 
 ---
 
